@@ -1,6 +1,6 @@
 # ACT container patches
 
-The image pins ACT `act4` commit `1c3e9f2a89e103eeed0a3e6ba1bc699f100fd481`. The commit sizes the trap signature region per test chunk: the default is 0, the privileged generator reserves 1500 entries, and assembly tests link with a 128-byte stack. The image applies one temporary source patch.
+The image pins ACT `act4` commit `5cea4c08876c1844c827a878987c8d2f8b8cd305`. The commit sizes the trap signature region per test chunk: the default is 0, the privileged generator reserves 1500 entries, and assembly tests link with a 128-byte stack. The image applies one temporary source patch.
 
 ## Trap handler xEPC advance without ZCA
 

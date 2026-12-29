@@ -6,8 +6,7 @@ This container image generates and runs the [RISC-V Architectural Certification 
 
 - the ACT4 framework
 - the Sail reference simulator (RV32 and RV64)
-- the gems of the RISC-V Unified Database (UDB)
-- the Python virtual environment
+- the Python virtual environment, including the RISC-V Unified Database (UDB)
 - the xPack `riscv-none-elf-gcc` bare-metal toolchain, also available under the `riscv64-unknown-elf-*` names
 
 The Dockerfile ARGs pin all versions.
